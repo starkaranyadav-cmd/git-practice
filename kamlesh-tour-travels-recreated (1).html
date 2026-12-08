@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#092b3a" />
+  <meta name="description" content="Kamlesh Tour & Travels — comfortable cab services, airport transfers, city tours and outstation trips in Mirzapur and Vindhyachal." />
+  <title>Kamlesh Tour & Travels | Explore Mirzapur</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: {
+          ink: '#092b3a', deep: '#0e4050', teal: '#0d9488', aqua: '#5eead4', mist: '#f1f8f8', sand: '#f7faf9'
+        },
+        fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+        boxShadow: { soft: '0 18px 50px rgba(9,43,58,.10)' }
+      }}
+    }
+  </script>
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    html { scroll-behavior: smooth; }
+    body { font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+    .hero-bg { background-image: linear-gradient(90deg, rgba(4,26,36,.86) 0%, rgba(4,26,36,.60) 48%, rgba(4,26,36,.12) 100%), url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2400&q=90'); }
+    .hero-slide { transition: opacity .6s ease; }
+    .vehicle-card img { transition: transform .55s ease; }
+    .vehicle-card:hover img { transform: scale(1.06); }
+    .reveal { animation: rise .7s ease both; animation-delay: var(--delay, 0ms); }
+    .reveal-card { animation: rise .7s ease both; animation-delay: var(--delay, 0ms); }
+    @keyframes rise { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: translateY(0); } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; } }
+  </style>
+</head>
+<body class="bg-white text-slate-700 antialiased">
+  <!-- Top contact strip -->
+  <div class="hidden bg-ink text-white sm:block">
+    <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-2 text-xs lg:px-8">
+      <p class="text-white/80">Your journey, our responsibility — Explore Mirzapur</p>
+      <div class="flex items-center gap-5"><a class="hover:text-aqua" href="tel:+9108081333594">☎ +91 08081333594</a><a class="hover:text-aqua" href="mailto:kamleshtourandtravels@gmail.com">✉ kamleshtourandtravels@gmail.com</a></div>
+    </div>
+  </div>
+  <!-- Navigation -->
+  <header class="sticky top-0 z-50 border-b border-slate-100 bg-white/95 backdrop-blur-md">
+    <nav class="mx-auto flex max-w-7xl items-center justify-between px-5 py-4 lg:px-8" aria-label="Main navigation">
+      <a href="#home" class="flex items-center gap-3" aria-label="Kamlesh Tour and Travels home">
+        <span class="grid h-11 w-11 place-items-center rounded-2xl bg-teal text-xl font-extrabold text-white shadow-md shadow-teal/20">K</span>
+        <span class="leading-tight"><span class="block text-base font-extrabold tracking-tight text-ink sm:text-lg">KAMLESH <span class="text-teal">TOUR & TRAVELS</span></span><span class="mt-1 block text-[10px] font-semibold uppercase tracking-[.22em] text-slate-500">Explore Mirzapur</span></span>
+      </a>
+      <div class="hidden items-center gap-7 text-sm font-semibold text-slate-600 lg:flex">
+        <a class="transition hover:text-teal" href="#home">Home</a><a class="transition hover:text-teal" href="#why-us">Why Choose Us</a><a class="transition hover:text-teal" href="#fleet">Our Fleet</a><a class="transition hover:text-teal" href="#reviews">Reviews</a><a class="transition hover:text-teal" href="#about">About</a><a class="transition hover:text-teal" href="#contact">Contact</a>
+      </div>
+      <a href="tel:+9108081333594" class="hidden rounded-full bg-teal px-5 py-3 text-sm font-bold text-white shadow-lg shadow-teal/20 transition hover:bg-ink sm:inline-flex">Call & Book <span class="ml-2">↗</span></a>
+      <button id="menuBtn" class="grid h-10 w-10 place-items-center rounded-xl border border-slate-200 text-ink lg:hidden" aria-label="Open navigation" aria-expanded="false"><svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </nav>
+    <div id="mobileMenu" class="hidden border-t border-slate-100 bg-white px-5 pb-5 lg:hidden">
+      <div class="flex flex-col gap-1 text-sm font-semibold"><a class="rounded-lg px-3 py-3 hover:bg-mist" href="#home">Home</a><a class="rounded-lg px-3 py-3 hover:bg-mist" href="#why-us">Why Choose Us</a><a class="rounded-lg px-3 py-3 hover:bg-mist" href="#fleet">Our Fleet</a><a class="rounded-lg px-3 py-3 hover:bg-mist" href="#reviews">Reviews</a><a class="rounded-lg px-3 py-3 hover:bg-mist" href="#about">About</a><a class="rounded-lg px-3 py-3 hover:bg-mist" href="#contact">Contact</a><a class="mt-2 rounded-xl bg-teal px-4 py-3 text-center text-white" href="tel:+9108081333594">Call & Book Now</a></div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero-bg relative isolate min-h-[610px] bg-cover bg-center sm:min-h-[680px]">
+      <div class="absolute inset-0 -z-10 bg-gradient-to-t from-ink/45 via-transparent to-ink/10"></div>
+      <div class="mx-auto grid min-h-[610px] max-w-7xl items-center px-5 py-16 sm:min-h-[680px] lg:grid-cols-[1.1fr_.9fr] lg:px-8">
+        <div class="max-w-2xl text-white reveal" style="--delay: 100ms;">
+          <div class="mb-6 inline-flex items-center gap-2 rounded-full border border-white/30 bg-white/10 px-4 py-2 text-xs font-bold uppercase tracking-[.18em] backdrop-blur reveal" style="--delay: 200ms;"><span class="h-2 w-2 rounded-full bg-aqua"></span> Welcome to Explore Mirzapur</div>
+          <h1 class="text-4xl font-extrabold leading-[1.08] tracking-tight sm:text-6xl lg:text-7xl reveal" style="--delay: 300ms;">Every journey<br />starts with <span class="text-aqua">comfort.</span></h1>
+          <p class="mt-6 max-w-xl text-base leading-8 text-white/85 sm:text-lg reveal" style="--delay: 400ms;">Best travel agency in Mirzapur for reliable cab services, airport transfers, city rides and outstation trips. Travel comfortably, arrive on time.</p>
+          <div class="mt-8 flex flex-col gap-3 sm:flex-row reveal" style="--delay: 500ms;"><a href="tel:+9108081333594" class="inline-flex items-center justify-center rounded-full bg-teal px-7 py-4 font-bold text-white shadow-xl shadow-black/20 transition hover:bg-white hover:text-ink">Call & Book Now <span class="ml-3 text-lg">↗</span></a><a href="#fleet" class="inline-flex items-center justify-center rounded-full border border-white/50 bg-white/10 px-7 py-4 font-bold text-white backdrop-blur transition hover:bg-white hover:text-ink">Explore Our Fleet</a></div>
+          <div class="mt-10 flex flex-wrap gap-x-7 gap-y-3 text-sm font-medium text-white/90 reveal" style="--delay: 600ms;"><span>✓ On-time pickup</span><span>✓ Professional drivers</span><span>✓ Clear pricing</span></div>
+        </div>
+        <div class="mt-12 hidden justify-end lg:flex">
+          <div class="w-full max-w-sm rounded-3xl border border-white/35 bg-white/95 p-6 shadow-2xl backdrop-blur-xl">
+            <p class="text-xs font-bold uppercase tracking-[.2em] text-teal">Plan your ride</p><h2 class="mt-2 text-2xl font-extrabold text-ink">Where can we take you?</h2><p class="mt-2 text-sm leading-6 text-slate-500">Share your trip details and contact our team to confirm your booking.</p>
+            <form id="heroBooking" class="mt-5 space-y-3">
+              <label class="block"><span class="mb-1.5 block text-xs font-bold text-slate-600">Pickup location</span><input name="pickup" required placeholder="e.g. Mirzapur Railway Station" class="w-full rounded-xl border border-slate-200 bg-sand px-4 py-3 text-sm outline-none transition focus:border-teal focus:ring-2 focus:ring-teal/15" /></label>
+              <label class="block"><span class="mb-1.5 block text-xs font-bold text-slate-600">Destination</span><input name="destination" required placeholder="Where are you going?" class="w-full rounded-xl border border-slate-200 bg-sand px-4 py-3 text-sm outline-none transition focus:border-teal focus:ring-2 focus:ring-teal/15" /></label>
+              <label class="block"><span class="mb-1.5 block text-xs font-bold text-slate-600">Vehicle type</span><select name="vehicle" class="w-full rounded-xl border border-slate-200 bg-sand px-4 py-3 text-sm outline-none focus:border-teal"><option>Swift Dzire</option><option>Ertiga</option><option>Innova</option><option>Kia</option><option>Tempo Traveller</option></select></label>
+              <button class="w-full rounded-xl bg-ink px-5 py-3.5 text-sm font-bold text-white transition hover:bg-teal" type="submit">Request a Booking <span class="ml-2">→</span></button>
+              <p class="text-center text-[11px] text-slate-400">Booking request opens WhatsApp to contact our team.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+      <div class="absolute bottom-0 left-0 right-0 h-12 bg-gradient-to-t from-white/10 to-transparent"></div>
+    </section>
+
+    <!-- Quick highlights -->
+    <section class="relative z-10 mx-auto -mt-1 max-w-7xl px-5 lg:-mt-10 lg:px-8">
+      <div class="grid grid-cols-2 overflow-hidden rounded-2xl border border-slate-100 bg-white shadow-soft md:grid-cols-4">
+        <div class="reveal-card flex items-center gap-3 border-b border-r border-slate-100 p-5 md:border-b-0" style="--delay: 120ms;"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-teal/10 text-xl text-teal">◷</span><div><p class="font-extrabold text-ink">On time</p><p class="mt-1 text-xs text-slate-500">Pickup & drop</p></div></div>
+        <div class="reveal-card flex items-center gap-3 border-b border-slate-100 p-5 md:border-b-0 md:border-r" style="--delay: 220ms;"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-teal/10 text-xl text-teal">♧</span><div><p class="font-extrabold text-ink">Experienced</p><p class="mt-1 text-xs text-slate-500">Local drivers</p></div></div>
+        <div class="reveal-card flex items-center gap-3 border-r border-slate-100 p-5" style="--delay: 320ms;"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-teal/10 text-xl text-teal">✧</span><div><p class="font-extrabold text-ink">Well maintained</p><p class="mt-1 text-xs text-slate-500">Comfortable cabs</p></div></div>
+        <div class="reveal-card flex items-center gap-3 p-5" style="--delay: 420ms;"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-teal/10 text-xl text-teal">₹</span><div><p class="font-extrabold text-ink">Transparent</p><p class="mt-1 text-xs text-slate-500">Clear fare details</p></div></div>
+      </div>
+    </section>
+
+    <!-- Why choose us -->
+    <section id="why-us" class="mx-auto max-w-7xl px-5 py-20 lg:px-8 lg:py-28">
+      <div class="grid gap-12 lg:grid-cols-2 lg:items-center">
+        <div class="relative">
+          <img class="h-[380px] w-full rounded-[2rem] object-cover shadow-soft sm:h-[490px]" src="https://images.unsplash.com/photo-1449965408869-eaa3f722e40d?auto=format&fit=crop&w=1600&q=85" alt="Comfortable car ready for a journey" loading="lazy" />
+          <div class="absolute -bottom-6 right-5 max-w-[245px] rounded-2xl bg-ink p-5 text-white shadow-xl sm:-right-5"><p class="text-3xl font-extrabold text-aqua">Your trip,</p><p class="mt-1 text-sm font-medium text-white/80">planned around your comfort.</p></div>
+        </div>
+        <div class="pt-5 lg:pl-8">
+          <p class="text-xs font-extrabold uppercase tracking-[.22em] text-teal">Travel with confidence</p><h2 class="mt-4 text-3xl font-extrabold leading-tight tracking-tight text-ink sm:text-5xl">Why choose Kamlesh Tour & Travels?</h2><p class="mt-5 leading-8 text-slate-500">Safe, reliable and comfortable cab services in and around Mirzapur — for airport transfers, city rides and outstation trips. We make getting there easy.</p>
+          <div class="mt-8 grid gap-6 sm:grid-cols-2">
+            <div class="reveal-card flex gap-4" style="--delay: 120ms;"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-mist text-xl text-teal">◷</span><div><h3 class="font-extrabold text-ink">On-time pickup & drop</h3><p class="mt-2 text-sm leading-6 text-slate-500">Punctual service so you can plan your day with confidence.</p></div></div>
+            <div class="reveal-card flex gap-4" style="--delay: 220ms;"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-mist text-xl text-teal">♙</span><div><h3 class="font-extrabold text-ink">Professional drivers</h3><p class="mt-2 text-sm leading-6 text-slate-500">Experienced drivers familiar with local routes and traffic.</p></div></div>
+            <div class="reveal-card flex gap-4" style="--delay: 320ms;"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-mist text-xl text-teal">✦</span><div><h3 class="font-extrabold text-ink">Clean, maintained cabs</h3><p class="mt-2 text-sm leading-6 text-slate-500">Comfortable vehicles for local and longer journeys.</p></div></div>
+            <div class="reveal-card flex gap-4" style="--delay: 420ms;"><span class="grid h-12 w-12 shrink-0 place-items-center rounded-2xl bg-mist text-xl text-teal">₹</span><div><h3 class="font-extrabold text-ink">Transparent pricing</h3><p class="mt-2 text-sm leading-6 text-slate-500">Clear per-kilometre rates with no surprise charges.</p></div></div>
+          </div>
+          <a href="#contact" class="mt-9 inline-flex items-center font-bold text-teal hover:text-ink">Talk to our team <span class="ml-3 text-xl">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fleet -->
+    <section id="fleet" class="bg-mist py-20 sm:py-24">
+      <div class="mx-auto max-w-7xl px-5 lg:px-8">
+        <div class="mx-auto max-w-2xl text-center"><p class="text-xs font-extrabold uppercase tracking-[.22em] text-teal">Comfort for every trip</p><h2 class="mt-4 text-3xl font-extrabold tracking-tight text-ink sm:text-5xl">Find the right ride for you</h2><p class="mt-4 leading-7 text-slate-500">Choose a vehicle that fits your travel plans, from quick city rides to family tours and group journeys.</p></div>
+        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <article class="vehicle-card reveal-card overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-soft" style="--delay: 100ms;"><div class="relative h-56 overflow-hidden"><img class="h-full w-full object-cover" src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=1200&q=85" alt="Sedan car for city rides" loading="lazy"/><span class="absolute right-4 top-4 rounded-full bg-white px-4 py-2 text-sm font-extrabold text-ink">₹11 / Km</span></div><div class="p-6"><div class="flex items-center justify-between"><h3 class="text-xl font-extrabold text-ink">Swift Dzire</h3><span class="rounded-lg bg-mist px-3 py-1 text-xs font-bold text-teal">4 seats</span></div><p class="mt-3 text-sm leading-6 text-slate-500">Best for solo travellers and small-family city rides.</p><div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-5"><div><p class="text-xs text-slate-400">Starting booking fare</p><p class="mt-1 font-extrabold text-ink">₹599 <span class="text-xs font-medium text-slate-400">onwards</span></p></div><a href="tel:+9108081333594" class="rounded-full bg-ink px-4 py-2.5 text-sm font-bold text-white transition hover:bg-teal">Book Now ↗</a></div></div></article>
+          <article class="vehicle-card reveal-card overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-soft" style="--delay: 200ms;"><div class="relative h-56 overflow-hidden"><img class="h-full w-full object-cover" src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=1200&q=85" alt="Family SUV vehicle" loading="lazy"/><span class="absolute right-4 top-4 rounded-full bg-white px-4 py-2 text-sm font-extrabold text-ink">₹13 / Km</span></div><div class="p-6"><div class="flex items-center justify-between"><h3 class="text-xl font-extrabold text-ink">Ertiga</h3><span class="rounded-lg bg-mist px-3 py-1 text-xs font-bold text-teal">7 seats</span></div><p class="mt-3 text-sm leading-6 text-slate-500">Perfect for group city tours and family trips.</p><div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-5"><div><p class="text-xs text-slate-400">Starting booking fare</p><p class="mt-1 font-extrabold text-ink">₹699 <span class="text-xs font-medium text-slate-400">onwards</span></p></div><a href="tel:+9108081333594" class="rounded-full bg-ink px-4 py-2.5 text-sm font-bold text-white transition hover:bg-teal">Book Now ↗</a></div></div></article>
+          <article class="vehicle-card reveal-card overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-soft" style="--delay: 300ms;"><div class="relative h-56 overflow-hidden"><img class="h-full w-full object-cover" src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=1200&q=85" alt="Comfortable premium car" loading="lazy"/><span class="absolute right-4 top-4 rounded-full bg-white px-4 py-2 text-sm font-extrabold text-ink">₹16 / Km</span></div><div class="p-6"><div class="flex items-center justify-between"><h3 class="text-xl font-extrabold text-ink">Innova</h3><span class="rounded-lg bg-mist px-3 py-1 text-xs font-bold text-teal">7 seats</span></div><p class="mt-3 text-sm leading-6 text-slate-500">A comfortable choice for long outstation journeys.</p><div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-5"><div><p class="text-xs text-slate-400">Starting booking fare</p><p class="mt-1 font-extrabold text-ink">₹899 <span class="text-xs font-medium text-slate-400">onwards</span></p></div><a href="tel:+9108081333594" class="rounded-full bg-ink px-4 py-2.5 text-sm font-bold text-white transition hover:bg-teal">Book Now ↗</a></div></div></article>
+          <article class="vehicle-card reveal-card overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-soft" style="--delay: 400ms;"><div class="relative h-56 overflow-hidden"><img class="h-full w-full object-cover" src="https://images.unsplash.com/photo-1617469767053-d3b523a0b982?auto=format&fit=crop&w=1200&q=85" alt="Modern car for business and airport travel" loading="lazy"/><span class="absolute right-4 top-4 rounded-full bg-white px-4 py-2 text-sm font-extrabold text-ink">₹14 / Km</span></div><div class="p-6"><div class="flex items-center justify-between"><h3 class="text-xl font-extrabold text-ink">Kia</h3><span class="rounded-lg bg-mist px-3 py-1 text-xs font-bold text-teal">4 seats</span></div><p class="mt-3 text-sm leading-6 text-slate-500">A smart option for business meetings and airport trips.</p><div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-5"><div><p class="text-xs text-slate-400">Starting booking fare</p><p class="mt-1 font-extrabold text-ink">₹799 <span class="text-xs font-medium text-slate-400">onwards</span></p></div><a href="tel:+9108081333594" class="rounded-full bg-ink px-4 py-2.5 text-sm font-bold text-white transition hover:bg-teal">Book Now ↗</a></div></div></article>
+          <article class="vehicle-card reveal-card overflow-hidden rounded-3xl border border-slate-100 bg-white shadow-sm transition hover:-translate-y-1 hover:shadow-soft sm:col-span-2 lg:col-span-2" style="--delay: 500ms;"><div class="grid h-full md:grid-cols-2"><div class="relative min-h-56 overflow-hidden"><img class="absolute inset-0 h-full w-full object-cover" src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=85" alt="Group travel vehicle on the road" loading="lazy"/><span class="absolute right-4 top-4 rounded-full bg-white px-4 py-2 text-sm font-extrabold text-ink">₹25 / Km</span></div><div class="flex flex-col justify-center p-6 sm:p-8"><div class="flex items-center justify-between"><h3 class="text-xl font-extrabold text-ink">Tempo Traveller</h3><span class="rounded-lg bg-mist px-3 py-1 text-xs font-bold text-teal">12 seats</span></div><p class="mt-3 text-sm leading-6 text-slate-500">Ideal for group tours, events, pilgrimages and family outings.</p><div class="mt-5 flex items-center justify-between border-t border-slate-100 pt-5"><div><p class="text-xs text-slate-400">Starting booking fare</p><p class="mt-1 font-extrabold text-ink">₹1,200 <span class="text-xs font-medium text-slate-400">onwards</span></p></div><a href="tel:+9108081333594" class="rounded-full bg-ink px-4 py-2.5 text-sm font-bold text-white transition hover:bg-teal">Book Now ↗</a></div></div></div></article>
+        </div>
+        <p class="mt-6 text-center text-xs leading-5 text-slate-400">Displayed rates are based on information published on the reference website. Please confirm final fare, availability and trip terms when booking.</p>
+      </div>
+    </section>
+
+    <!-- Services banner -->
+    <section class="bg-ink py-16 text-white sm:py-20">
+      <div class="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-[.8fr_1.2fr] lg:items-center lg:px-8">
+        <div><p class="text-xs font-extrabold uppercase tracking-[.22em] text-aqua">Wherever you need to go</p><h2 class="mt-4 text-3xl font-extrabold leading-tight sm:text-4xl">One trusted travel partner for every journey.</h2><p class="mt-4 leading-7 text-white/65">From local sightseeing to outstation travel, we help make your ride simple and comfortable.</p><a href="tel:+9108081333594" class="mt-7 inline-flex rounded-full bg-teal px-6 py-3.5 font-bold text-white transition hover:bg-white hover:text-ink">Plan your trip ↗</a></div>
+        <div class="grid gap-4 sm:grid-cols-2">
+          <div class="reveal-card rounded-2xl border border-white/10 bg-white/5 p-5" style="--delay: 120ms;"><span class="text-2xl text-aqua">✈</span><h3 class="mt-4 font-extrabold">Airport transfers</h3><p class="mt-2 text-sm leading-6 text-white/60">Airport pickup and drop services planned around your schedule.</p></div>
+          <div class="reveal-card rounded-2xl border border-white/10 bg-white/5 p-5" style="--delay: 220ms;"><span class="text-2xl text-aqua">⌖</span><h3 class="mt-4 font-extrabold">City tours</h3><p class="mt-2 text-sm leading-6 text-white/60">Explore Mirzapur, Vindhyachal and nearby attractions with ease.</p></div>
+          <div class="reveal-card rounded-2xl border border-white/10 bg-white/5 p-5" style="--delay: 320ms;"><span class="text-2xl text-aqua">↗</span><h3 class="mt-4 font-extrabold">Outstation trips</h3><p class="mt-2 text-sm leading-6 text-white/60">Comfortable travel for intercity visits and longer journeys.</p></div>
+          <div class="reveal-card rounded-2xl border border-white/10 bg-white/5 p-5" style="--delay: 420ms;"><span class="text-2xl text-aqua">♧</span><h3 class="mt-4 font-extrabold">Pilgrimage & events</h3><p class="mt-2 text-sm leading-6 text-white/60">Vehicle options for temple visits, weddings and group outings.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="reviews" class="mx-auto max-w-7xl px-5 py-20 sm:py-24 lg:px-8">
+      <div class="flex flex-col justify-between gap-5 sm:flex-row sm:items-end"><div><p class="text-xs font-extrabold uppercase tracking-[.22em] text-teal">What our customers say</p><h2 class="mt-4 text-3xl font-extrabold tracking-tight text-ink sm:text-5xl">Stories from the road</h2><p class="mt-4 max-w-2xl leading-7 text-slate-500">Experiences shared on the reference website by travellers using cab services around Mirzapur.</p></div><div class="flex gap-2"><button id="prevReview" class="grid h-11 w-11 place-items-center rounded-full border border-slate-200 text-ink transition hover:border-teal hover:bg-teal hover:text-white" aria-label="Previous review">←</button><button id="nextReview" class="grid h-11 w-11 place-items-center rounded-full border border-slate-200 text-ink transition hover:border-teal hover:bg-teal hover:text-white" aria-label="Next review">→</button></div></div>
+      <div id="reviewGrid" class="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
+        <article class="review-card rounded-3xl border border-slate-100 bg-white p-6 shadow-sm"><div class="text-lg tracking-widest text-amber-400">★★★★★</div><p class="mt-4 leading-7 text-slate-600">“Cab time se pahunch gayi, driver polite tha aur poori ride smooth rahi. Airport tak kaafi comfortable journey thi.”</p><div class="mt-6 flex items-center gap-3 border-t border-slate-100 pt-5"><div class="grid h-11 w-11 place-items-center rounded-full bg-teal/10 font-extrabold text-teal">RV</div><div><p class="font-extrabold text-ink">Rahul Verma</p><p class="mt-1 text-xs text-slate-400">Airport drop — Varanasi</p></div></div></article>
+        <article class="review-card rounded-3xl border border-slate-100 bg-white p-6 shadow-sm"><div class="text-lg tracking-widest text-amber-400">★★★★★</div><p class="mt-4 leading-7 text-slate-600">“Family ke saath full day darshan ke liye booking ki, gaadi clean thi aur driver ne sab mandir peacefully cover karwa diye.”</p><div class="mt-6 flex items-center gap-3 border-t border-slate-100 pt-5"><div class="grid h-11 w-11 place-items-center rounded-full bg-teal/10 font-extrabold text-teal">NS</div><div><p class="font-extrabold text-ink">Neha Singh</p><p class="mt-1 text-xs text-slate-400">Vindhyachal temple visit</p></div></div></article>
+        <article class="review-card rounded-3xl border border-slate-100 bg-white p-6 shadow-sm"><div class="text-lg tracking-widest text-amber-400">★★★★★</div><p class="mt-4 leading-7 text-slate-600">“Fare pehle hi clear kar diya gaya, koi hidden charge nahi tha. Innova long drive ke liye bahut comfortable rahi.”</p><div class="mt-6 flex items-center gap-3 border-t border-slate-100 pt-5"><div class="grid h-11 w-11 place-items-center rounded-full bg-teal/10 font-extrabold text-teal">AK</div><div><p class="font-extrabold text-ink">Amit Kumar</p><p class="mt-1 text-xs text-slate-400">Outstation trip — Prayagraj</p></div></div></article>
+        <article class="review-card hidden rounded-3xl border border-slate-100 bg-white p-6 shadow-sm"><div class="text-lg tracking-widest text-amber-400">★★★★★</div><p class="mt-4 leading-7 text-slate-600">“Train late thi phir bhi driver contact me raha. Station se hotel tak safe aur tension-free drop mil gaya.”</p><div class="mt-6 flex items-center gap-3 border-t border-slate-100 pt-5"><div class="grid h-11 w-11 place-items-center rounded-full bg-teal/10 font-extrabold text-teal">PS</div><div><p class="font-extrabold text-ink">Priya Sharma</p><p class="mt-1 text-xs text-slate-400">Railway station pickup</p></div></div></article>
+        <article class="review-card hidden rounded-3xl border border-slate-100 bg-white p-6 shadow-sm"><div class="text-lg tracking-widest text-amber-400">★★★★★</div><p class="mt-4 leading-7 text-slate-600">“Time-bound meetings ke liye cab li, driver ne exact route plan kiya aur har location par time se drop kiya.”</p><div class="mt-6 flex items-center gap-3 border-t border-slate-100 pt-5"><div class="grid h-11 w-11 place-items-center rounded-full bg-teal/10 font-extrabold text-teal">ST</div><div><p class="font-extrabold text-ink">Sanjay Tiwari</p><p class="mt-1 text-xs text-slate-400">Corporate meeting — Mirzapur</p></div></div></article>
+        <article class="review-card hidden rounded-3xl border border-slate-100 bg-white p-6 shadow-sm"><div class="text-lg tracking-widest text-amber-400">★★★★★</div><p class="mt-4 leading-7 text-slate-600">“Kids ke saath travel karna easy ho gaya, driver helpful tha aur poore din AC cab ke saath enjoy kiya.”</p><div class="mt-6 flex items-center gap-3 border-t border-slate-100 pt-5"><div class="grid h-11 w-11 place-items-center rounded-full bg-teal/10 font-extrabold text-teal">AG</div><div><p class="font-extrabold text-ink">Anjali Gupta</p><p class="mt-1 text-xs text-slate-400">Family trip — Local sightseeing</p></div></div></article>
+      </div>
+      <p class="mt-4 text-xs text-slate-400">Review text is reproduced from the public reference website and is not independently verified.</p>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="bg-sand py-20 sm:py-24">
+      <div class="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-2 lg:items-center lg:px-8">
+        <div><p class="text-xs font-extrabold uppercase tracking-[.22em] text-teal">About Kamlesh Tours</p><h2 class="mt-4 text-3xl font-extrabold leading-tight tracking-tight text-ink sm:text-5xl">A comfortable journey is a better journey.</h2><p class="mt-6 leading-8 text-slate-500">Kamlesh Tour & Travels (Explore Mirzapur) provides cab services for airport transfers, city tours, outstation trips and local sightseeing in and around Mirzapur.</p><p class="mt-4 leading-8 text-slate-500">Our goal is to make every journey smooth, on-time and hassle-free, with comfortable vehicles and courteous drivers.</p><a href="#contact" class="mt-7 inline-flex items-center rounded-full bg-ink px-6 py-3.5 font-bold text-white transition hover:bg-teal">Get in touch <span class="ml-3">→</span></a></div>
+        <div class="relative"><img class="h-[360px] w-full rounded-[2rem] object-cover shadow-soft sm:h-[440px]" src="https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=1500&q=85" alt="Scenic journey destination" loading="lazy"/><div class="absolute -bottom-5 left-5 rounded-2xl bg-white p-5 shadow-soft sm:left-8"><p class="text-sm font-extrabold text-ink">Explore Mirzapur</p><p class="mt-1 text-xs text-slate-500">Mirzapur · Vindhyachal · Beyond</p></div></div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="mx-auto max-w-7xl px-5 py-20 sm:py-24 lg:px-8">
+      <div class="overflow-hidden rounded-[2rem] bg-ink shadow-soft">
+        <div class="grid lg:grid-cols-[.9fr_1.1fr]">
+          <div class="p-7 text-white sm:p-10 lg:p-12"><p class="text-xs font-extrabold uppercase tracking-[.22em] text-aqua">Contact us</p><h2 class="mt-4 text-3xl font-extrabold tracking-tight sm:text-4xl">Ready for your next trip?</h2><p class="mt-4 leading-7 text-white/65">Tell us where you want to go. Our team can help you choose a vehicle and confirm the fare.</p>
+            <div class="mt-8 space-y-5"><div class="flex gap-4"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl text-aqua">⌖</span><div><p class="font-bold">Corporate Office</p><p class="mt-1 text-sm leading-6 text-white/65">Atal Chowk, Kantit,<br/>Vindhyachal, Mirzapur,<br/>Uttar Pradesh 231307</p></div></div><div class="flex gap-4"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl text-aqua">☎</span><div><p class="font-bold">For service & booking</p><a class="mt-1 block text-sm text-white/70 hover:text-aqua" href="tel:+9108081333594">+91 08081333594</a></div></div><div class="flex gap-4"><span class="grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-white/10 text-xl text-aqua">✉</span><div><p class="font-bold">Email us</p><a class="mt-1 block break-all text-sm text-white/70 hover:text-aqua" href="mailto:kamleshtourandtravels@gmail.com">kamleshtourandtravels@gmail.com</a></div></div></div>
+          </div>
+          <div class="bg-white p-7 sm:p-10 lg:p-12"><h3 class="text-2xl font-extrabold text-ink">Request a ride</h3><p class="mt-2 text-sm text-slate-500">Fill in the details and send your request on WhatsApp.</p>
+            <form id="contactBooking" class="mt-7 grid gap-4 sm:grid-cols-2">
+              <label class="block"><span class="mb-2 block text-xs font-bold text-slate-600">Your name *</span><input name="name" required autocomplete="name" placeholder="Full name" class="w-full rounded-xl border border-slate-200 px-4 py-3.5 text-sm outline-none transition focus:border-teal focus:ring-2 focus:ring-teal/15"/></label>
+              <label class="block"><span class="mb-2 block text-xs font-bold text-slate-600">Phone number *</span><input name="phone" required type="tel" pattern="[0-9+() -]{8,18}" autocomplete="tel" placeholder="Mobile number" class="w-full rounded-xl border border-slate-200 px-4 py-3.5 text-sm outline-none transition focus:border-teal focus:ring-2 focus:ring-teal/15"/></label>
+              <label class="block"><span class="mb-2 block text-xs font-bold text-slate-600">Pickup location *</span><input name="pickup" required placeholder="Pickup address" class="w-full rounded-xl border border-slate-200 px-4 py-3.5 text-sm outline-none transition focus:border-teal focus:ring-2 focus:ring-teal/15"/></label>
+              <label class="block"><span class="mb-2 block text-xs font-bold text-slate-600">Destination *</span><input name="destination" required placeholder="Destination" class="w-full rounded-xl border border-slate-200 px-4 py-3.5 text-sm outline-none transition focus:border-teal focus:ring-2 focus:ring-teal/15"/></label>
+              <label class="block sm:col-span-2"><span class="mb-2 block text-xs font-bold text-slate-600">Vehicle preference</span><select name="vehicle" class="w-full rounded-xl border border-slate-200 bg-white px-4 py-3.5 text-sm outline-none focus:border-teal"><option>Swift Dzire</option><option>Ertiga</option><option>Innova</option><option>Kia</option><option>Tempo Traveller</option><option>Not sure — please advise</option></select></label>
+              <label class="block sm:col-span-2"><span class="mb-2 block text-xs font-bold text-slate-600">Trip details (optional)</span><textarea name="details" rows="3" placeholder="Date, time, passengers or other details" class="w-full resize-y rounded-xl border border-slate-200 px-4 py-3.5 text-sm outline-none transition focus:border-teal focus:ring-2 focus:ring-teal/15"></textarea></label>
+              <button type="submit" class="sm:col-span-2 rounded-xl bg-teal px-6 py-4 font-extrabold text-white shadow-lg shadow-teal/20 transition hover:bg-ink">Send booking request on WhatsApp <span class="ml-2">↗</span></button>
+              <p class="sm:col-span-2 text-xs leading-5 text-slate-400">This demo form opens WhatsApp with your details pre-filled; it does not save or submit information to a server.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-[#061f2a] text-white">
+    <div class="mx-auto grid max-w-7xl gap-10 px-5 py-12 sm:grid-cols-2 lg:grid-cols-4 lg:px-8">
+      <div class="sm:col-span-2"><a href="#home" class="inline-flex items-center gap-3"><span class="grid h-11 w-11 place-items-center rounded-2xl bg-teal text-xl font-extrabold">K</span><span><span class="block font-extrabold">KAMLESH TOUR & TRAVELS</span><span class="mt-1 block text-[10px] uppercase tracking-[.22em] text-white/50">Explore Mirzapur</span></span></a><p class="mt-5 max-w-md text-sm leading-7 text-white/55">Reliable, comfortable cab services for airport transfers, city rides, outstation trips and local sightseeing around Mirzapur.</p></div>
+      <div><h3 class="font-extrabold">Quick links</h3><div class="mt-4 flex flex-col gap-3 text-sm text-white/60"><a class="hover:text-aqua" href="#home">Home</a><a class="hover:text-aqua" href="#why-us">Why Choose Us</a><a class="hover:text-aqua" href="#fleet">Our Fleet</a><a class="hover:text-aqua" href="#reviews">Customer Reviews</a><a class="hover:text-aqua" href="#about">About Us</a></div></div>
+      <div><h3 class="font-extrabold">Get in touch</h3><div class="mt-4 space-y-3 text-sm leading-6 text-white/60"><a class="block hover:text-aqua" href="tel:+9108081333594">+91 08081333594</a><a class="block break-all hover:text-aqua" href="mailto:kamleshtourandtravels@gmail.com">kamleshtourandtravels@gmail.com</a><p>Atal Chowk, Kantit, Vindhyachal, Mirzapur, UP 231307</p></div></div>
+    </div>
+    <div class="border-t border-white/10"><div class="mx-auto flex max-w-7xl flex-col gap-2 px-5 py-5 text-xs text-white/40 sm:flex-row sm:items-center sm:justify-between lg:px-8"><p>© <span id="year"></span> Kamlesh Tour & Travels. All rights reserved.</p><a class="hover:text-aqua" href="#home">Back to top ↑</a></div></div>
+  </footer>
+
+  <a href="https://wa.me/918081333594" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-40 grid h-14 w-14 place-items-center rounded-full bg-[#25D366] text-2xl text-white shadow-xl shadow-black/20 transition hover:scale-105">☏</a>
+  <script>
+    const menuBtn = document.getElementById('menuBtn');
+    const mobileMenu = document.getElementById('mobileMenu');
+    menuBtn.addEventListener('click', () => {
+      const isOpen = !mobileMenu.classList.contains('hidden');
+      mobileMenu.classList.toggle('hidden');
+      menuBtn.setAttribute('aria-expanded', String(!isOpen));
+    });
+    mobileMenu.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      mobileMenu.classList.add('hidden'); menuBtn.setAttribute('aria-expanded', 'false');
+    }));
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    function sendBooking(form) {
+      const data = new FormData(form);
+      const entries = [...data.entries()].filter(([, value]) => String(value).trim() !== '');
+      const message = 'Hello Kamlesh Tour & Travels, I would like to request a cab booking.\n' + entries.map(([key, value]) => key.charAt(0).toUpperCase() + key.slice(1) + ': ' + value).join('\n');
+      window.open('https://wa.me/918081333594?text=' + encodeURIComponent(message), '_blank', 'noopener,noreferrer');
+    }
+    document.getElementById('heroBooking').addEventListener('submit', event => { event.preventDefault(); sendBooking(event.currentTarget); });
+    document.getElementById('contactBooking').addEventListener('submit', event => { event.preventDefault(); sendBooking(event.currentTarget); });
+
+    const reviewCards = [...document.querySelectorAll('.review-card')];
+    let reviewStart = 0;
+    function renderReviews() {
+      const count = window.innerWidth >= 1024 ? 3 : window.innerWidth >= 768 ? 2 : 1;
+      reviewCards.forEach((card, index) => {
+        const relative = (index - reviewStart + reviewCards.length) % reviewCards.length;
+        card.classList.toggle('hidden', relative >= count);
+      });
+    }
+    document.getElementById('prevReview').addEventListener('click', () => { reviewStart = (reviewStart - 1 + reviewCards.length) % reviewCards.length; renderReviews(); });
+    document.getElementById('nextReview').addEventListener('click', () => { reviewStart = (reviewStart + 1) % reviewCards.length; renderReviews(); });
+    window.addEventListener('resize', renderReviews);
+    renderReviews();
+  </script>
+</body>
+</html>
